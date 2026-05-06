@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Valeria Morandi | Portfolio</title>
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="fondo-medico"></div>
+    <div class="fondo-tech"></div>
+
+    <nav class="menu-fijo">
+        <a href="#inicio">Inicio</a>
+        <a href="#conocimientos">Conocimientos</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main class="contenedor-scroll">
+        <!-- SECCIÓN 1: INICIO -->
+        <section id="inicio" class="tarjeta-principal">
+            <header>
+                <div class="foto-perfil">
+                    <!-- Asegurate que tu foto esté en la carpeta img y se llame perfil.jpeg -->
+                    <img src="img/perfil.jpeg" alt="Dra. Valeria Morandi"> 
+                </div>
+                <h1 class="nombre">VALERIA MORANDI</h1>
+                <p class="subtitulo">
+                    Médica Neumonóloga | Hospital Cetrángolo <br>
+                    Estudiante de Programación (UTN)
+                </p>
+            </header>
+            <div class="contenido-grid">
+                <div class="info-bloque">
+                    <h3>🩺 Perfil Médico</h3>
+                    <p>Médica Neumonóloga con más de 30 años de experiencia. Internista en Htal. Dr. Antonio A. Cetrángolo. Subespecializada en Hipertensión Pulmonar. </p>
+                </div>
+                <div class="info-bloque">
+                    <h3>💻 Perfil Tech</h3>
+                    <p>Desarrolladora en formación enfocada en la integración de ambas disciplinas: medicina y tecnología.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: CONOCIMIENTOS -->
+        <section id="conocimientos" class="tarjeta-principal">
+            <h2 class="nombre">CONOCIMIENTOS</h2>
+            <div class="contenido-grid">
+                <div class="info-bloque">
+                    <h3>Tecnologías</h3>
+                    <p>Conociminetos básicos de HTML, CSS, JavaScript, C#, SQL Server.</p>
+                </div>
+                <div class="info-bloque">
+                    <h3>Idiomas</h3>
+                    <p>
+                        <span class="etiqueta">Español:</span> <span class="valor">Nativo</span><br>
+                        <span class="etiqueta">Inglés:</span> <span class="valor">Avanzado</span><br>
+                        <span class="etiqueta">Italiano:</span> <span class="valor">Avanzado</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: PROYECTOS -->
+        <section id="proyectos" class="tarjeta-principal">
+            <h2 class="nombre">PROYECTOS</h2>
+            <div class="info-bloque" style="grid-column: span 2;">
+                <p>Podés revisar mis repositorios y trabajos académicos en GitHub:</p>
+                <br>
+                <a href="https://github.com" class="boton-enviar" target="_blank" style="text-decoration: none; display: inline-block;">
+                    <i class="fa-brands fa-github"></i> VER REPOSITORIO
+                </a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: CONTACTO -->
+        <section id="contacto" class="tarjeta-principal">
+            <h2 class="nombre">CONTACTO</h2>
+            <form class="formulario-contacto" action="https://formsubmit.co/consultva@icloud.com" method="POST">
+                <input type="text" name="name" placeholder="Tu Nombre" required>
+                <input type="email" name="email" placeholder="Tu Email" required>
+                <textarea name="message" placeholder="¿En qué puedo ayudarte?" rows="4" required></textarea>
+                <button type="submit" class="boton-enviar">ENVIAR MENSAJE</button>
+            </form>
+            
+            <div class="redes">
+                <a href="https://wa.me" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

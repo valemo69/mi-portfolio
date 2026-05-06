@@ -1,0 +1,128 @@
+/* Configuración General */
+body {
+    margin: 0;
+    background-color: #020617;
+    font-family: 'Segoe UI', sans-serif;
+    color: #f1f5f9;
+    overflow-x: hidden;
+}
+
+/* Fondos Decorativos */
+.fondo-medico, .fondo-tech {
+    position: fixed;
+    top: 0; width: 50%; height: 100%;
+    opacity: 0.08; z-index: -1;
+    background-size: cover;
+    background-position: center;
+}
+.fondo-medico { left: 0; background-image: url('https://unsplash.com'); }
+.fondo-tech { right: 0; background-image: url('https://unsplash.com'); }
+
+/* Navegación */
+.menu-fijo {
+    position: fixed;
+    top: 0; width: 100%;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    text-align: center;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(100, 255, 218, 0.2);
+}
+.menu-fijo a {
+    color: #f1f5f9; text-decoration: none;
+    margin: 0 15px; font-size: 0.9rem;
+    font-weight: 500; transition: 0.3s;
+}
+.menu-fijo a:hover { color: #64ffda; }
+
+/* Contenedor Principal */
+.contenedor-scroll {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 20px;
+}
+
+/* Tarjetas */
+.tarjeta-principal {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 40px;
+    border-radius: 22px;
+    border: 1px solid rgba(100, 255, 218, 0.2);
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.nombre { color: #64ffda; letter-spacing: 2px; font-size: 2.5rem; margin-bottom: 10px; }
+.subtitulo { color: #cbd5e1; line-height: 1.6; margin-bottom: 30px; }
+
+/* Grid de información */
+.contenido-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: left;
+}
+
+.info-bloque {
+    background: rgba(30, 41, 59, 0.4);
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 3px solid #64ffda;
+}
+
+.info-bloque h3 { color: #64ffda; margin-top: 0; font-size: 1.1rem; }
+
+/* Foto de Perfil */
+.foto-perfil img {
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    border: 3px solid #64ffda;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* Idiomas y Etiquetas */
+.etiqueta { color: #64ffda; font-weight: bold; margin-right: 5px; }
+.valor { color: #f1f5f9; }
+
+/* Formulario */
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 25px 0;
+}
+.formulario-contacto input, .formulario-contacto textarea {
+    background: #0f172a;
+    border: 1px solid rgba(100, 255, 218, 0.3);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    outline: none;
+}
+.boton-enviar {
+    background: #64ffda;
+    color: #020617;
+    border: none;
+    padding: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.boton-enviar:hover { background: #4ecdb0; transform: translateY(-2px); }
+
+/* Redes */
+.redes { margin-top: 20px; }
+.redes a { color: #64ffda; text-decoration: none; margin: 0 15px; font-size: 1.1rem; }
+
+/* Responsive */
+@media (max-width: 650px) {
+    .contenido-grid { grid-template-columns: 1fr; }
+    .nombre { font-size: 1.8rem; }
+}
